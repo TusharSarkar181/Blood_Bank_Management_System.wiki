@@ -1,1 +1,1 @@
-HOME
+welcome to Blood Bank Management System!
