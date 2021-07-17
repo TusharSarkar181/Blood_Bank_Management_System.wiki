@@ -1,7 +1,7 @@
 # Documentation Tool: Sphinx
 ### Installation Process:
 Follow the steps shown in the YouTube Video below (Link Given):<br>
-**link**:[How to Install Sphinx Documentation Tool](https://www.youtube.com/watch?v=jyrfgwhOmNQ&list=LL&index=1)
+**link**:[How to install Sphinx](https://www.youtube.com/watch?v=klNmZOOpSos)
 
 ### Using Sphinx:
 Follow the steps shown in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Sphinx” documentation tool (Link Given):<br>
