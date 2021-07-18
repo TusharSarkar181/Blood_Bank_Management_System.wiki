@@ -1,6 +1,6 @@
 # Coding Standards: (Python)
 ### Variable Name:<br>
-Variable name should in lower case. For multiple word variables(avoid multiple words in all lowercase), the should be in **“lower_case_with_underscores”**.
+Variable name should in lower case. For multiple word variables(avoid multiple words in all lowercase), they should be in **“lower_case_with_underscores”**.
 
 **Example:**<br>
 this_is_a_variable_name<br>
