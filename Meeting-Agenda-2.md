@@ -9,10 +9,12 @@ The next 2 week, we are going to work on a use case diagram, use case details an
 * The decision about the Documentation Tool that the team will use in the project.
 
 ## General Items
-* Allocate two members to create Use case diagram.
+* Allocate three members to create Use case diagram.
 
-* Allocate two/three members to complete the use case details.
+* Allocate three members to complete the use case details.
 
 * Each member should come up with their UI (User Interface) draft.
 
 * Allocate one member to design homepage UI (User Interface) draft.
+
+* Allocate three members to create Database Schema.
