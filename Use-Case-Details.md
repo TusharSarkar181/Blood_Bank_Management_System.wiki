@@ -24,7 +24,7 @@
 ## Actor:Admin,User 
 # Scenario:
 * Admin can view the Donor details information page.
-* Usercan view theDonor details informationpage.
+* User can view theDonor details informationpage.
 ## Exception:
 * Loading too many donors can cause server traffic.
 ## Precondition:
