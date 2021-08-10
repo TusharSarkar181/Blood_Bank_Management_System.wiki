@@ -11,10 +11,10 @@
 ## Precondition:
 * Admin has a device with internet connectivity.
 * Users have a device with internet connectivity.
-* Donorhave a device with internet connectivity.
+* Donors have a device with internet connectivity.
 * Admin are registered.
 * Users are registered.
-* Donor are registered.
+* Donors are registered.
 ## Postcondition:
 * Successful: Admin, Users, Donor login to the site.
 * Unsuccessful: Due to network error or internet connectivity, Admin, users, Donors are unable to log in.
