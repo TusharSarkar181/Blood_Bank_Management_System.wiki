@@ -7,3 +7,4 @@ Date/Location: 05-Aug-2021, Discord Attendees: Farjana Yeasmin Toma (F1), Tushar
 •	Complete Use case diagram.<br>
 •	Complete Use case details.<br>
 •	Complete UI draft for each function.
+![](https://user-images.githubusercontent.com/86250031/128910770-3e8946a5-7c6f-4153-b63b-1251786e0697.PNG)
