@@ -14,7 +14,7 @@
 * Donorhave a device with internet connectivity.
 * Admin are registered.
 * Users are registered.
-* Donorare registered.
+* Donor are registered.
 ## Postcondition:
 * Successful: Admin, Users, Donor login to the site.
 * Unsuccessful: Due to network error or internet connectivity, Admin, users, Donors are unable to log in.
