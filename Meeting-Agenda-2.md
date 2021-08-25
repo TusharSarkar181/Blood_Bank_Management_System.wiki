@@ -1,4 +1,4 @@
-# Meeting Agenda 02
+
 **Date/Location: 18-07-2021, Google Meet**
 ## Information Updates/Reminders:<br>
 
