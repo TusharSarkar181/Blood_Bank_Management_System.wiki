@@ -1,5 +1,5 @@
 
-Date/Location: 05-Aug-2021, Discord Attendees: Farjana Yeasmin Toma (F1), Tushar Sarkar(TS), Jahid Hasan Aoni(JA) Start Time: 8.00pm End Time: 8.45pm
+**Date/Location:** 05-Aug-2021, <br>**Attendees:** Farjana Yeasmin Toma (F1), Tushar Sarkar(TS), Jahid Hasan Aoni(JA)<br> **Start Time:** 8.00pm<br> **End Time:** 8.45pm
 ### Decisions
 •	python standard format for coding will be used as a Coding standard for the project. (sample format is uploaded in slack and GitHub Wiki)<br>
 •	Documentation tool “Sphinx” is selected for the project.
