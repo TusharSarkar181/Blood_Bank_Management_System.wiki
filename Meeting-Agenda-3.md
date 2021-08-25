@@ -1,4 +1,4 @@
-# Meeting Agenda
+
 **Date/Location: 24-Aug-2021, Google Meet**
 # Information Updates/Reminders
 * In the next two weeks, we are going to work on building a web-based application.
