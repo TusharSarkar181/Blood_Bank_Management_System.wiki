@@ -21,11 +21,13 @@ A test runner is a component which orchestrates the execution of tests and provi
 The unittest module provides a rich set of tools for constructing and running tests. This section demonstrates that a small subset of the tools suffices to meet the needs of most users.<br>
 
 Here is a short script to test three-string methods:
+![](https://user-images.githubusercontent.com/86250031/130975584-8f30645e-975a-4bac-bace-88bf9ec0c7ff.PNG)
 
 ## Usage
 * Import unittest
 * Test name must start with test_
 * From terminal run command: python file_name.py
 ## Testing these methods:
-
+![](https://user-images.githubusercontent.com/86250031/130975607-549e0c05-b032-44aa-a0b9-d04da72a84bd.PNG)
 ## Test Class:
+![](https://user-images.githubusercontent.com/86250031/130975619-06388e3e-a079-495d-abfb-2bc05d525b63.PNG)
